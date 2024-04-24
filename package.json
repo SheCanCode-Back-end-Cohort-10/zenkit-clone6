@@ -5,8 +5,8 @@
   "main": "src/server.js",
   "type": "module",
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "nodemon",
+    "start": "node init && node src/index.js",
+    "dev": "node init && nodemon",
     "test": "jest"
   },
   "keywords": [],
